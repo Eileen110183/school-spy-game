@@ -356,7 +356,7 @@ let shouldKeepDrawerOpen = false;
 
 function defaultState() {
   return {
-    unlocked: 0,
+    unlocked: Math.max(LEVELS.length - 1, 0),
     cur: 0,
     step: 0,
     qIdx: 0,
@@ -375,7 +375,7 @@ function loadState() {
     if (!p || typeof p !== "object") return defaultState();
     const maxIdx = Math.max(LEVELS.length - 1, 0);
     const cur = Number.isInteger(p.cur) ? Math.min(Math.max(p.cur, 0), maxIdx) : 0;
-    const unlocked = Number.isInteger(p.unlocked) ? Math.min(Math.max(p.unlocked, 0), maxIdx) : 0;
+    const unlocked = maxIdx;
     const step = Number.isInteger(p.step) ? Math.min(Math.max(p.step, 0), 2) : 0;
     const maxQ = Math.max((LEVELS[cur]?.questions?.length || 1) - 1, 0);
     const qIdx = Number.isInteger(p.qIdx) ? Math.min(Math.max(p.qIdx, 0), maxQ) : 0;
@@ -536,19 +536,18 @@ function hideGag() {
 function renderMap() {
   const map = document.getElementById("map");
   map.innerHTML = LEVELS.map((l, i) => {
-    const locked = i > state.unlocked;
     const active = i === state.cur;
     const cleared = isLevelCleared(l.id);
     const correct = getLevelCorrectCount(l.id);
-    const statusText = locked
-      ? "通关上一关解锁"
-      : cleared
-        ? "已结案"
-        : correct > 0
-          ? `进行中 (${correct}/${l.questions.length})`
-          : "进行中";
-    return `<button type="button" class="lvl-btn ${active ? "active" : ""} ${locked ? "locked" : ""}" data-lvl="${i}" ${locked ? "disabled" : ""}>
-      <div class="lvl-title">${locked ? "🔒 " : cleared ? "✅ " : "🕵️ "}${l.title}</div>
+    const statusText = cleared
+      ? "已结案"
+      : correct > 0
+        ? `进行中 (${correct}/${l.questions.length})`
+        : active
+          ? "进行中"
+          : "点击进入";
+    return `<button type="button" class="lvl-btn ${active ? "active" : ""}" data-lvl="${i}">
+      <div class="lvl-title">${cleared ? "✅ " : "🕵️ "}${l.title}</div>
       <div class="lvl-status">${statusText}</div>
     </button>`;
   }).join("");
@@ -556,7 +555,7 @@ function renderMap() {
   map.querySelectorAll(".lvl-btn").forEach(btn => {
     btn.addEventListener("click", () => {
       const idx = Number(btn.dataset.lvl);
-      if (idx <= state.unlocked) selectLevel(idx);
+      selectLevel(idx);
     });
   });
 }
@@ -703,7 +702,7 @@ function renderStep3(lvl) {
 
   return `
     <div class="step-panel">
-      <div class="step-desc">逐题拆穿谣言！答对全部 <strong>${lvl.questions.length} 题</strong> 即可结案解锁下一关。</div>
+      <div class="step-desc">逐题拆穿谣言！答对全部 <strong>${lvl.questions.length} 题</strong> 即可结案。</div>
 
       <details class="drawer-box" id="storyDrawer" ${shouldKeepDrawerOpen ? "open" : ""}>
         <summary>📖 点开回看本关情报卡（忘细节了随时翻）</summary>
@@ -746,7 +745,7 @@ function renderStep3(lvl) {
       ${cleared ? `
         <div class="clear-banner">
           <div class="trophy">${hasNextLvl ? "🎉" : "🏆"}</div>
-          <div class="title">${hasNextLvl ? "本关全部结案！下一关已解锁" : `恭喜王牌特工！全部 ${LEVELS.length} 个档案已破案`}</div>
+          <div class="title">${hasNextLvl ? "本关全部结案！" : `恭喜王牌特工！全部 ${LEVELS.length} 个档案已破案`}</div>
           <div class="desc">${hasNextLvl ? "准备好迎接下一个离奇历史事件了吗？" : "你可以随时切换关卡重温词汇和趣味阅读。"}</div>
           ${hasNextLvl ? `<button type="button" class="ok-btn pulse-ready" id="nextLvlBtn">开启下一关 →</button>` : ""}
         </div>
@@ -906,7 +905,7 @@ async function init() {
       l.cards.reduce((sum, html) => sum + (html.match(/class="hl"/g) || []).length, 0)
     );
     document.getElementById("headerSub").textContent =
-      data.subtitle || `已收录 ${LEVELS.length} 篇阅读档案 · 三阶逐级闯关版`;
+      data.subtitle || `已收录 ${LEVELS.length} 篇阅读档案 · 自由选关版`;
     state = loadState();
     render();
   } catch (err) {
