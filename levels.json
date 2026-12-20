@@ -1,0 +1,551 @@
+{
+  "subtitle": "KB 4 + 1000 Basic Words 衔接 · 6 大关卡（真题干扰项校准）",
+  "levels": [
+    {
+      "id": 0,
+      "title": "第1关：古罗马臭味洗衣店",
+      "vocab": [
+        {
+          "term": "old pee",
+          "ipa": "/əʊld piː/",
+          "cn": "陈年尿液（本关臭味梗）"
+        },
+        {
+          "term": "street corner",
+          "ipa": "/striːt ˈkɔːnə/",
+          "cn": "街角（空间定位词）"
+        },
+        {
+          "term": "step on",
+          "ipa": "/step ɒn/",
+          "cn": "踩在……上（动作词组）"
+        },
+        {
+          "term": "clean",
+          "ipa": "/kliːn/",
+          "cn": "清洁；干净的"
+        },
+        {
+          "term": "rich",
+          "ipa": "/rɪtʃ/",
+          "cn": "富有的"
+        },
+        {
+          "term": "tax",
+          "ipa": "/tæks/",
+          "cn": "税"
+        }
+      ],
+      "cards": [
+        "In ancient Rome, people did not have washing machines or soap. So how did they <span class=\"hl\" data-tip=\"清洁\">clean</span> their dirty clothes? They used something really <span class=\"hl\" data-tip=\"猜词位：看前后情绪温度！\">gross</span>—<span class=\"hl\" data-tip=\"陈年尿液\">old pee</span>!",
+        "Workers put large <span class=\"dim\">pots</span> on the <span class=\"hl\" data-tip=\"街角\">street corners</span>. People walked by and filled the pots for free. Then, the workers took the pots back to the laundry shops and <span class=\"hl\" data-tip=\"踩在……上\">stepped on</span> the clothes with their <span class=\"dim\">bare feet</span>. Believe it or not, this smelly liquid actually made white clothes look very bright!",
+        "Because this liquid was so useful, some people got <span class=\"hl\" data-tip=\"富有的\">rich</span> by selling it. Later, a Roman <span class=\"dim\">emperor</span> decided to put a <span class=\"hl\" data-tip=\"税\">tax</span> on it. When his son laughed and said it smelled bad, the emperor held a gold coin to his son’s nose and asked, \"Does this smell?\""
+      ],
+      "winGag": {
+        "emoji": "😎🐱🦶✨",
+        "title": "光脚踩出黄金泡泡！",
+        "sub": "特工眼神够毒，细节没漏网",
+        "stamp": "CASE SOLVED"
+      },
+      "badGag": {
+        "emoji": "🪠😵🪰💫",
+        "title": "皮搋子吸屏 + 苍蝇倒栽葱！",
+        "sub": "差一点！线索躲在卡片里啦",
+        "stamp": "TRY AGAIN"
+      },
+      "questions": [
+        {
+          "type": "细节定位",
+          "q": "Q1. According to the file, Roman workers ____ to wash clothes.",
+          "opts": [
+            "A. bought the liquid from passers-by",
+            "B. stepped on the clothes in their shops",
+            "C. washed the clothes on street corners",
+            "D. added soap into the large pots"
+          ],
+          "ans": 1,
+          "clue": "线索坐标：情报卡 2 第 2 句（filled the pots for free；took the pots back to the laundry shops and stepped on the clothes）。",
+          "hint": "四个选项全用原文词拼出来：A 偷换了“免费 vs 购买”，C 偷换了“地点（街角 vs 店里）”，D 偷换了“did not have soap”。"
+        },
+        {
+          "type": "词义推断",
+          "q": "Q2. In Card 1, the underlined word \"gross\" means ____.",
+          "opts": [
+            "A. very smelly",
+            "B. very useful",
+            "C. very expensive",
+            "D. very bright"
+          ],
+          "ans": 0,
+          "clue": "线索坐标：情报卡 1 破折号直接解释 gross—old pee，且后文用 smelly liquid 回指。",
+          "hint": "真题高频套路：4 个选项都是“very + 原文/常识形容词”的平行结构，回看破折号后面的解释才能锁定情绪方向。"
+        },
+        {
+          "type": "主旨标题",
+          "q": "Q3. What is the secret file mainly about?",
+          "opts": [
+            "A. The life of a Roman emperor.",
+            "B. The history of washing machines.",
+            "C. The smelly way Romans cleaned clothes.",
+            "D. The ways to make money in Rome."
+          ],
+          "ans": 2,
+          "clue": "线索坐标：三张卡片依次讲古罗马洗衣难题、用尿液踩洗、售卖与征税，主线是“古罗马奇葩洗衣法”。",
+          "hint": "辨析“局部细节”与“全文主线”：A 只占最后一句，B 和 D 分别是开头的背景词与结尾的支线。"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "第2关：古埃及鳄鱼牙膏",
+      "vocab": [
+        {
+          "term": "brush teeth",
+          "ipa": "/brʌʃ tiːθ/",
+          "cn": "刷牙"
+        },
+        {
+          "term": "mix together",
+          "ipa": "/mɪks təˈɡeðə/",
+          "cn": "混合在一起"
+        },
+        {
+          "term": "powder",
+          "ipa": "/ˈpaʊdə/",
+          "cn": "粉末"
+        },
+        {
+          "term": "crocodile",
+          "ipa": "/ˈkrɒkədaɪl/",
+          "cn": "鳄鱼"
+        },
+        {
+          "term": "bright",
+          "ipa": "/braɪt/",
+          "cn": "明亮的；洁白的"
+        }
+      ],
+      "cards": [
+        "Long ago in ancient Egypt, people wanted <span class=\"hl\" data-tip=\"洁白的\">bright</span> smiles, so they made their own <span class=\"hl\" data-tip=\"刷牙\">toothpaste</span>.",
+        "They <span class=\"hl\" data-tip=\"混合在一起\">mixed together</span> rock salt, mint, dried flowers, and <span class=\"hl\" data-tip=\"鳄鱼\">crocodile</span> <span class=\"hl\" data-tip=\"粉末\">powder</span>. It sounded <span class=\"hl\" data-tip=\"猜词位：看前后句对比！\">weird</span>, yet it cleaned teeth before modern brushes existed."
+      ],
+      "winGag": {
+        "emoji": "🐊🪥⭐",
+        "title": "鳄鱼咔哒刷出星星牙！",
+        "sub": "古埃及配方被你破解了",
+        "stamp": "MINTY WIN"
+      },
+      "badGag": {
+        "emoji": "🐊🤧🦷💨",
+        "title": "鳄鱼打喷嚏，假牙飞出框！",
+        "sub": "回卡片 2 看看配方表",
+        "stamp": "OOPS"
+      },
+      "questions": [
+        {
+          "type": "细节定位",
+          "q": "Q1. Based on Card 2, people did NOT put ____ into their toothpaste.",
+          "opts": [
+            "A. rock salt",
+            "B. fresh flowers",
+            "C. dried flowers",
+            "D. crocodile powder"
+          ],
+          "ans": 1,
+          "clue": "线索坐标：情报卡 2 第 1 句写的是 dried flowers（干花），不是 fresh flowers（鲜花）。",
+          "hint": "真题最爱玩的“一词之差”：四个选项长短一致、都在说原料，仔细核对 flowers 前面的形容词！"
+        },
+        {
+          "type": "词义推断",
+          "q": "Q2. The word \"weird\" in Card 2 means ____.",
+          "opts": [
+            "A. strange",
+            "B. modern",
+            "C. bright",
+            "D. clean"
+          ],
+          "ans": 0,
+          "clue": "线索坐标：yet 引出转折——It sounded weird, yet it cleaned teeth.",
+          "hint": "B/C/D 全是原文里出现过的真词！遇到转折词 yet，weird 必须和“cleaned teeth（正向实用）”形成反差。"
+        },
+        {
+          "type": "主旨标题",
+          "q": "Q3. What is the file mainly about?",
+          "opts": [
+            "A. The advantages of modern brushes.",
+            "B. The unusual toothpaste in ancient Egypt.",
+            "C. The reasons why crocodiles are dangerous.",
+            "D. How to make bright smiles at home."
+          ],
+          "ans": 1,
+          "clue": "线索坐标：全文两张卡都在介绍古埃及人如何自制奇特牙膏。",
+          "hint": "套用真题主旨排错法：A 是末尾顺带提到的词，C 常识正确但原文没提，D 偷换成了“生活教程”。"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "第3关：都铎王朝假发危机",
+      "vocab": [
+        {
+          "term": "wear a wig",
+          "ipa": "/weə ə wɪɡ/",
+          "cn": "戴假发"
+        },
+        {
+          "term": "blow away",
+          "ipa": "/bləʊ əˈweɪ/",
+          "cn": "吹走"
+        },
+        {
+          "term": "fashion",
+          "ipa": "/ˈfæʃn/",
+          "cn": "时尚；流行"
+        },
+        {
+          "term": "hide",
+          "ipa": "/haɪd/",
+          "cn": "藏；遮住"
+        }
+      ],
+      "cards": [
+        "In Tudor times, <span class=\"hl\" data-tip=\"时尚\">fashion</span> changed fast. Some nobles <span class=\"hl\" data-tip=\"戴假发\">wore wigs</span> to <span class=\"hl\" data-tip=\"遮住\">hide</span> thin hair or stay warm.",
+        "On windy days, a huge wig could <span class=\"hl\" data-tip=\"吹走\">blow away</span> right in front of the court—leaving a shiny head that surprised everyone."
+      ],
+      "winGag": {
+        "emoji": "👑💇‍♂️✨",
+        "title": "巨型卷毛假发稳稳落地！",
+        "sub": "特工顺利通关 Boss 关",
+        "stamp": "MASTER SPY"
+      },
+      "badGag": {
+        "emoji": "💨 Wig→☀️",
+        "title": "一阵妖风把假发吹飞了！",
+        "sub": "再看一眼情报卡 2",
+        "stamp": "WINDY MISS"
+      },
+      "questions": [
+        {
+          "type": "细节定位",
+          "q": "Q1. According to the file, some nobles wore wigs to ____.",
+          "opts": [
+            "A. surprise everyone at court",
+            "B. cover thin hair",
+            "C. follow every windy day",
+            "D. look taller than others"
+          ],
+          "ans": 1,
+          "clue": "线索坐标：情报卡 1 第 2 句（to hide thin hair or stay warm），同义改写为 cover thin hair。",
+          "hint": "A 是假发被吹走后的结果（因果倒置），C 抓了原文词 windy 拼错逻辑，D 符合常识但原文没提。"
+        },
+        {
+          "type": "词义推断",
+          "q": "Q2. The phrase \"blow away\" in Card 2 means ____.",
+          "opts": [
+            "A. fall off in the rain",
+            "B. fly off in the wind",
+            "C. grow bigger on cold days",
+            "D. shine bright in the sun"
+          ],
+          "ans": 1,
+          "clue": "线索坐标：情报卡 2 开头明确限定了场景 On windy days。",
+          "hint": "四个选项句式完全一致，别被常识迷惑：先锁定环境词 windy，再看动词 fly off。"
+        },
+        {
+          "type": "主旨标题",
+          "q": "Q3. What is the BEST title for this secret file?",
+          "opts": [
+            "A. The problem of windy wigs in court.",
+            "B. The history of fashion in Tudor times.",
+            "C. The reasons why nobles had thin hair.",
+            "D. How to keep wigs on your head."
+          ],
+          "ans": 0,
+          "clue": "线索坐标：全文先讲贵族戴假发，再讲大风天假发在宫廷被吹飞的尴尬危机。",
+          "hint": "B 范围过大，C 把局部原因当成了主旨，D 偷换成了“方法建议”（原文没教怎么固定假发）。"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "第4关：真题实战·大象双雄档案",
+      "vocab": [
+        {
+          "term": "weigh",
+          "ipa": "/weɪ/",
+          "cn": "重达……（weighing 8 tons）"
+        },
+        {
+          "term": "ton",
+          "ipa": "/tʌn/",
+          "cn": "吨（重量单位）"
+        },
+        {
+          "term": "centimetre",
+          "ipa": "/ˈsentɪmiːtə/",
+          "cn": "厘米"
+        },
+        {
+          "term": "kilogram",
+          "ipa": "/ˈkɪləɡræm/",
+          "cn": "千克；公斤"
+        },
+        {
+          "term": "goods",
+          "ipa": "/ɡʊdz/",
+          "cn": "货物；商品（小心不是“好的”！）"
+        },
+        {
+          "term": "take care of",
+          "ipa": "/teɪk keə ɒv/",
+          "cn": "照顾；照看"
+        }
+      ],
+      "cards": [
+        "There are two kinds of elephants on land. One is the <span class=\"dim\">Asian (亚洲的)</span> elephant and the other is the <span class=\"dim\">African (非洲的)</span> elephant. Which one is bigger? A 15-year-old African elephant is about 4 metres high and <span class=\"hl\" data-tip=\"重达……\">weighing</span> 8 <span class=\"hl\" data-tip=\"吨（1吨=1000千克）\">tons</span>. African elephants are the biggest animals on land. They are often bigger than Asian elephants. Elephants like to live together. We can find almost 100 elephants eat together and drink together. How tall and how heavy is a baby elephant? Do you know? It's about 100 <span class=\"hl\" data-tip=\"厘米\">centimetres</span> high and 100 <span class=\"hl\" data-tip=\"千克；公斤\">kilograms</span>.",
+        "As we know, the dog is a smart animal. But the elephant is smarter than the dog. Elephants can do many things for us. They can carry the <span class=\"hl\" data-tip=\"猜词位：动作是 carry（搬运），所以绝不是“好的”！\">goods</span>. They can even <span class=\"hl\" data-tip=\"照顾；照看\">take care of</span> human babies. Elephants are really our friends."
+      ],
+      "winGag": {
+        "emoji": "🐘⚖️✨",
+        "title": "8吨巨象稳稳过关！",
+        "sub": "真题里的比较级和熟词僻义全被你识破啦",
+        "stamp": "EXAM MASTER"
+      },
+      "badGag": {
+        "emoji": "🐘💨📦",
+        "title": "大象甩鼻子，货物飞出去啦！",
+        "sub": "注意核对数字、比较级方向和动作 carry",
+        "stamp": "CHECK AGAIN"
+      },
+      "questions": [
+        {
+          "type": "细节定位",
+          "q": "Q1. According to Card 1, how heavy is a 15-year-old African elephant?",
+          "opts": [
+            "A. About 4 tons",
+            "B. About 8 tons",
+            "C. About 100 kilograms",
+            "D. About 100 tons"
+          ],
+          "ans": 1,
+          "clue": "线索坐标：情报卡 1 第 4 句（A 15-year-old African elephant is about 4 metres high and weighing 8 tons）。",
+          "hint": "四个选项全用原文里的真实数字（4、8、100）拼出来！核对“who（15岁非洲象 vs 幼象）+ unit（metre / ton / kilogram）”。"
+        },
+        {
+          "type": "词义推断",
+          "q": "Q2. In Card 2, the underlined word \"goods\" most likely means ____.",
+          "opts": [
+            "A. things for selling or carrying",
+            "B. kind and friendly people",
+            "C. good food for baby elephants",
+            "D. smart animals like dogs"
+          ],
+          "ans": 0,
+          "clue": "线索坐标：情报卡 2 第 4 句（They can carry the goods）。",
+          "hint": "真题经典陷阱！别被长得像 good 的外形骗了，看看它前面的动词 carry（搬运）：大象能搬运的只能是“货物”。"
+        },
+        {
+          "type": "推理判断",
+          "q": "Q3. Which of the following is TRUE according to the file?",
+          "opts": [
+            "A. Asian elephants are bigger than African elephants.",
+            "B. Dogs are smarter than elephants.",
+            "C. Almost 100 elephants can eat and drink together.",
+            "D. A baby elephant is about 4 metres high."
+          ],
+          "ans": 2,
+          "clue": "线索坐标：情报卡 1 倒数第 4 句（We can find almost 100 elephants eat together and drink together）。",
+          "hint": "真题判断题高频三连坑：A 和 B 都把比较级方向写反了，D 把 15 岁非洲象的身高安到了小象头上。"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "第5关：毕业派对秘密通知",
+      "vocab": [
+        {
+          "term": "farewell party",
+          "ipa": "/ˌfeəˈwel ˈpɑːti/",
+          "cn": "告别派对"
+        },
+        {
+          "term": "last for",
+          "ipa": "/lɑːst fɔː/",
+          "cn": "持续（多长时间）"
+        },
+        {
+          "term": "prepare",
+          "ipa": "/prɪˈpeə/",
+          "cn": "准备"
+        },
+        {
+          "term": "prize",
+          "ipa": "/praɪz/",
+          "cn": "奖品"
+        },
+        {
+          "term": "uniform",
+          "ipa": "/ˈjuːnɪfɔːm/",
+          "cn": "校服"
+        },
+        {
+          "term": "surprise",
+          "ipa": "/səˈpraɪz/",
+          "cn": "惊喜"
+        }
+      ],
+      "cards": [
+        "Dear Grade Six explorers, this Friday is your last day at Sunny Hill Primary School! To celebrate your six great years together, we are holding a <span class=\"hl\" data-tip=\"告别派对\">farewell party</span> in the Music Hall from 1:30 p.m. to 4:30 p.m.",
+        "Before the party starts, there will be a short award ceremony. Teachers will give <span class=\"hl\" data-tip=\"奖品\">prizes</span> to hard-working students. Please wear your clean school <span class=\"hl\" data-tip=\"校服\">uniforms</span> and invite your parents to join us.",
+        "During the party, teachers will <span class=\"hl\" data-tip=\"准备\">prepare</span> fresh juice and sandwiches for everyone. After the party ends, don't leave early—there is a big <span class=\"hl\" data-tip=\"惊喜\">surprise</span>! Our head teacher will play the guitar and sing a funny song."
+      ],
+      "winGag": {
+        "emoji": "🎸🥪🎉",
+        "title": "校长抱吉他登场啦！",
+        "sub": "时间计算、前后顺序、对象归属全破译",
+        "stamp": "PARTY PRO"
+      },
+      "badGag": {
+        "emoji": "⏰😵🍰",
+        "title": "差点迟到错过惊喜彩蛋！",
+        "sub": "看清 before / during / after 三个时间窗",
+        "stamp": "CHECK TIME"
+      },
+      "questions": [
+        {
+          "type": "细节计算",
+          "q": "Q1. How long will the farewell party last?",
+          "opts": [
+            "A. Two hours",
+            "B. Three hours",
+            "C. Four hours",
+            "D. Six hours"
+          ],
+          "ans": 1,
+          "clue": "线索坐标：情报卡 1（from 1:30 p.m. to 4:30 p.m.），需要心算 4:30 - 1:30 = 3 小时。",
+          "hint": "别被文里的“six great years”干扰！抓时间段 1:30 p.m. 到 4:30 p.m. 做减法。"
+        },
+        {
+          "type": "细节定位",
+          "q": "Q2. What is the big surprise AFTER the party?",
+          "opts": [
+            "A. Teachers will hand out prizes to students.",
+            "B. Parents will make juice and sandwiches.",
+            "C. The head teacher will play music and sing.",
+            "D. Students will show off their new uniforms."
+          ],
+          "ans": 2,
+          "clue": "线索坐标：情报卡 3 最后两句（After the party ends... Our head teacher will play the guitar and sing）。",
+          "hint": "真题高频时间陷阱：A 是 before the party 发生的事，B 把准备食物的主角从老师偷换成了家长。"
+        },
+        {
+          "type": "细节定位",
+          "q": "Q3. What will the teachers prepare for the party?",
+          "opts": [
+            "A. School uniforms",
+            "B. Guitars and songs",
+            "C. Juice and sandwiches",
+            "D. Tickets for parents"
+          ],
+          "ans": 2,
+          "clue": "线索坐标：情报卡 3 第 1 句（teachers will prepare fresh juice and sandwiches for everyone）。",
+          "hint": "四个选项长相高度平行，回卡片 3 锁定动词 prepare 后面的宾语。"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "第6关：双语特工的秘密优势",
+      "vocab": [
+        {
+          "term": "communicate",
+          "ipa": "/kəˈmjuːnɪkeɪt/",
+          "cn": "交流；沟通"
+        },
+        {
+          "term": "independent",
+          "ipa": "/ˌɪndɪˈpendənt/",
+          "cn": "独立的"
+        },
+        {
+          "term": "culture",
+          "ipa": "/ˈkʌltʃə/",
+          "cn": "文化"
+        },
+        {
+          "term": "benefit",
+          "ipa": "/ˈbenɪfɪt/",
+          "cn": "好处；益处"
+        },
+        {
+          "term": "relationship",
+          "ipa": "/rɪˈleɪʃnʃɪp/",
+          "cn": "关系"
+        },
+        {
+          "term": "mother tongue",
+          "ipa": "/ˈmʌðə tʌŋ/",
+          "cn": "母语"
+        }
+      ],
+      "cards": [
+        "When the Chen family moved from Beijing to London, the parents stopped speaking Chinese at home so their kids could practise English faster. Years later, the kids visited their grandparents in Beijing—and felt sad because they could hardly <span class=\"hl\" data-tip=\"交流；沟通\">communicate</span> with them!",
+        "Knowing more than one language brings big <span class=\"hl\" data-tip=\"好处；益处\">benefits</span>. First, you become more <span class=\"hl\" data-tip=\"独立的\">independent</span> when travelling because you don't need others to translate. Second, local jokes and stories help you understand another <span class=\"hl\" data-tip=\"文化\">culture</span> much better. Finally, bilingual speakers help build stronger <span class=\"hl\" data-tip=\"关系\">relationships</span> between countries.",
+        "It is a pity when people never try to learn a second language. Yet it is even worse when people let themselves forget their own <span class=\"hl\" data-tip=\"猜词位：原文说离开北京后忘了中文！\">mother tongue</span> and lose touch with their roots."
+      ],
+      "winGag": {
+        "emoji": "🌍🗣️🏆",
+        "title": "双语通关！全球特工局向你致敬",
+        "sub": "你已经拿下了 6 篇高阶阅读档案",
+        "stamp": "BILINGUAL ACE"
+      },
+      "badGag": {
+        "emoji": "🤐🗺️💫",
+        "title": "信号中断，翻译器打结啦！",
+        "sub": "注意 even worse 后面的程度对比",
+        "stamp": "TRY AGAIN"
+      },
+      "questions": [
+        {
+          "type": "词义推断",
+          "q": "Q1. In Card 3, the phrase \"mother tongue\" means ____.",
+          "opts": [
+            "A. a person's first language",
+            "B. a new foreign language",
+            "C. silent body language",
+            "D. a language used in jokes"
+          ],
+          "ans": 0,
+          "clue": "线索坐标：卡片 1 说一家人放弃了中文（Chinese）只说英语，卡片 3 说忘记自己的 mother tongue 会与根失联。",
+          "hint": "四个选项全以 language 结尾，平行度很高！结合 Chen 一家的背景与 lose touch with their roots 判断。"
+        },
+        {
+          "type": "细节定位",
+          "q": "Q2. According to Card 2, knowing two languages helps you ____.",
+          "opts": [
+            "A. find a higher-paying job",
+            "B. travel more independently",
+            "C. learn history much faster",
+            "D. make friends with teachers"
+          ],
+          "ans": 1,
+          "clue": "线索坐标：卡片 2 第 2 句（you become more independent when travelling because you don't need others to translate）。",
+          "hint": "A 和 D 是常识听起来很对、但原文没提的干扰项；C 把文里的 culture 偷换成了 history。"
+        },
+        {
+          "type": "主旨标题",
+          "q": "Q3. What is the BEST title for this secret file?",
+          "opts": [
+            "A. The reasons why families move to London.",
+            "B. The best ways to learn English faster.",
+            "C. The benefits of keeping more than one language.",
+            "D. The funny local jokes from different countries."
+          ],
+          "ans": 2,
+          "clue": "线索坐标：卡片 1 用故事引出教训，卡片 2 列出三大好处，卡片 3 强调不要忘记母语。",
+          "hint": "A 是开头背景，B 偷换成了“学习方法”，D 是局部小细节，只有 C 概括了全文主线。"
+        }
+      ]
+    }
+  ]
+}
